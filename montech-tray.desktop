@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Montech Tray
+Comment=Montech HyperFlow Digital 360 status indicator
+Exec=python3 /home/softies/montech/montech_tray.py
+Icon=video-display
+Terminal=false
+X-GNOME-Autostart-enabled=true
+StartupNotify=false

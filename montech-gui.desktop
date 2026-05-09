@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Montech LCD
+GenericName=AIO LCD Settings
+Comment=Configure Montech HyperFlow Digital 360 LCD display
+Exec=python3 /home/softies/montech/montech_gui.py
+Icon=video-display
+Terminal=false
+Categories=System;Settings;HardwareSettings;
+Keywords=cooler;water;temperature;LCD;montech;
+StartupNotify=true

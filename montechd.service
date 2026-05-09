@@ -1,0 +1,18 @@
+[Unit]
+Description=Montech HyperFlow Digital 360 LCD driver
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 __HOME__/montech/montechd.py
+Environment="MONTECH_SOURCE=cpu"
+Environment="MONTECH_UNIT=c"
+Environment="MONTECH_INTERVAL=0.5"
+Environment="MONTECH_BAR_MIN=30"
+Environment="MONTECH_BAR_MAX=90"
+Restart=on-failure
+RestartSec=5
+User=__USER__
+
+[Install]
+WantedBy=multi-user.target
